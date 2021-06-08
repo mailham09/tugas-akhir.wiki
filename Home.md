@@ -3,12 +3,14 @@ Personal Project
 Minggu pertama :
 
 Mencari referensi project yang akan dibuat dan Membuat repository baru di github
+
 Minggu kedua - keempat :
 
 Membuat ui design
 Merancang login
 Merancang register
 Membuat product
+
 Minggu kelima - tujuh :
 
 Penyelesaian app
